@@ -9,14 +9,12 @@ typedef struct ListNode
 int	list_node_count(ListNode *head)
 {
 	(void)head;
-
 	int len = 0;
 
 	while(head != NULL){
-		len++;
 		head = head->next;
+		len++;
 	}
-
 	return(len);
 	return (0);
 }
