@@ -5,30 +5,31 @@ int ft_strlen(const char *s){
 	int i = 0;
 
 	while(s[i] != '\0'){
-	i++;
+		i++;
+	}
+	return(i);
 }
 
-return(i);
-
-}
 
 char *gm_strdup(const char *src)
 {
 	(void)src;
-	int i;
-	int len = ft_strlen(src);
+	char *p;
+	int i = 0;
 
-	char *dup = malloc(len + 1);
-	if (dup == NULL)
-		return (NULL);
-	i = 0;
-	while(src[i] != '\0'){
-		dup[i] = src[i];
-		i++;
-	}
+int len;
+len = ft_strlen(src);
+p = malloc(len + 1);
 
-	dup[i] = '\0';
+if (p == NULL)
+	return (NULL);
 
+while(src[i] !='\0'){
+	p[i] = src[i];
+	i++;
+}
 
-	return (dup);
+p[i] = '\0';
+
+return(p);
 }
