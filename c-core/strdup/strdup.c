@@ -1,35 +1,41 @@
-#include <stdlib.h>
 #include <stddef.h>
+#include <stdlib.h>
 
-int ft_strlen(const char *s){
-	int i = 0;
 
-	while(s[i] != '\0'){
+int	ft_len(const char *s)
+{
+	int	i;
+
+	i = 0;
+	while (s[i] != '\0')
+	{
 		i++;
 	}
-	return(i);
+	return (i);
 }
 
 
 char *gm_strdup(const char *src)
 {
 	(void)src;
-	char *p;
+
 	int i = 0;
+	int len = ft_len(src);
+	char *dst;
 
-int len;
-len = ft_strlen(src);
-p = malloc(len + 1);
+	dst = malloc(len + 1);
 
-if (p == NULL)
-	return (NULL);
+	if (dst == NULL)
+	{
+		return (NULL);
+	}
 
-while(src[i] !='\0'){
-	p[i] = src[i];
-	i++;
-}
+	while (src[i] != '\0')
+	{
+		dst[i] = src[i];
+		i++;
+	}
 
-p[i] = '\0';
-
-return(p);
+	dst[i] = '\0';
+	return (dst);
 }
