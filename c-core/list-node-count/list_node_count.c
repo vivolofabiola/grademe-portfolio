@@ -10,11 +10,9 @@ int	list_node_count(ListNode *head)
 {
 	(void)head;
 	int len = 0;
-
 	while(head != NULL){
-		head = head->next;
 		len++;
+		head = head->next;
 	}
-	return(len);
-	return (0);
+	return (len);
 }
