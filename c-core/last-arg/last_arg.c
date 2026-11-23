@@ -2,27 +2,23 @@
 
 int	main(int argc, char **argv)
 {
-	int i = 0;
-	int j = 0;
 	(void)argc;
 	(void)argv;
+	int i = 0;
+	int j = 0;
 
-if(argc < 2){
-	write(1, "wrong number of arguments\n", 26);
-	return 0;
-}
 
-if(argc > 1){
-	while(i < argc - 1){
+if(argc >= 2){
+	while(i < argc - 1)
 		i++;
-	}
 
-	while(argv[i][j] != '\0'){
+	while(argv[i][j]){
 		write(1, &argv[i][j], 1);
 		j++;
 	}
-write(1, "\n", 1);
+	write(1, "\n", 1);
+	return 0;
 }
-
+write(1, "wrong number of arguments\n", 26);
 	return (0);
 }
