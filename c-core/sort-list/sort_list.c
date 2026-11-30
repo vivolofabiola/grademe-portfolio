@@ -2,10 +2,9 @@
 
 ListNode	*sort_list(ListNode *lst, int (*cmp)(int, int))
 {
-	
-	ListNode *current = lst;
-	int temp;
 
+	ListNode *current = lst;
+	int temp = 0;
 	while(current && current->next){
 		if(cmp(current->data, current->next->data) == 0)
 		{
@@ -17,8 +16,9 @@ ListNode	*sort_list(ListNode *lst, int (*cmp)(int, int))
 		else{
 			current = current->next;
 		}
-	}
+		}
+
+
+
 	return (lst);
-
-
 }
